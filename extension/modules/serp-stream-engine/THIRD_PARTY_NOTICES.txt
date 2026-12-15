@@ -1,0 +1,25 @@
+SERP THIRD-PARTY NOTICES - modules/serp-stream-engine/
+
+The files in this folder save streamed videos as MP4 files.
+
+Written by SERP (SERP software, not open source):
+  stream-engine.mjs        SERP stream engine 1.1.0 (same file as the SERP app factory's engine)
+  legacy-converter.mjs     SERP adapter that gives older SERP extension pages the converter calls they use
+  adapter-config.mjs       SERP adapter setting for this extension (how a lost live segment is saved)
+  ../hls2mp4/hls2mp4.mjs, ../hls2mp4/simple-converter.mjs, ../dash2mp4/dash2mp4.mjs
+                           SERP entry points that load legacy-converter.mjs
+
+Third-party component:
+
+  Mediabunny 1.66.0
+    File:       mediabunny.min.mjs, unmodified. It is dist/bundles/mediabunny.min.mjs from the published
+                npm package, byte for byte.
+    SHA-256:    c26f218c23c3d2e97574c9399a75dccb91ceddcac3a6fd4593e9a390320b494a
+    Used for:   reading the video and audio packets of streamed videos and writing them into one MP4 file.
+    Copyright:  Copyright (c) 2026-present, Vanilagy and contributors.
+    Licence:    Mozilla Public License, version 2.0 (MPL-2.0). Full text in mediabunny.LICENSE.txt in this
+                folder (also at https://mozilla.org/MPL/2.0/).
+    Source:     npm package https://registry.npmjs.org/mediabunny/-/mediabunny-1.66.0.tgz
+                source at the release tag https://github.com/Vanilagy/mediabunny/tree/v1.66.0
+                project site https://mediabunny.dev/
+    The Mediabunny file is covered by MPL-2.0 only; the SERP files above are separate files that use it.

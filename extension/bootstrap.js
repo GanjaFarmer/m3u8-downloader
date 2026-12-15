@@ -1,0 +1,2 @@
+var bootstrap=function(){"use strict";function t(n){return n==null||typeof n=="function"?{main:n}:n}const r=t(()=>{console.log("M3U8 Downloader WXT bootstrap entrypoint (no-op).")});function i(){}function o(n,...c){}const e={debug:(...n)=>o(console.debug,...n),log:(...n)=>o(console.log,...n),warn:(...n)=>o(console.warn,...n),error:(...n)=>o(console.error,...n)};return(async()=>{try{return await r.main()}catch(n){throw e.error('The unlisted script "bootstrap" crashed on startup!',n),n}})()}();
+bootstrap;
